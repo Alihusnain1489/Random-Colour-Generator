@@ -1,4 +1,14 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Random Color Generator Widget
+
+A Shadow DOM web component widget that generates random colors on toggle. Built with Next.js and vanilla JavaScript.
+
+## Features
+
+- ✅ Shadow DOM encapsulation (no style conflicts)
+- ✅ 80vh height widget
+- ✅ Toggle switch to generate random colors
+- ✅ Works in any framework or plain HTML
+- ✅ No dependencies required
 
 ## Getting Started
 
@@ -6,31 +16,80 @@ First, run the development server:
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
-
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Open [http://localhost:3000](http://localhost:3000) with your browser to see the widget.
 
 ## Deploy on Vercel
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+1. Push your code to GitHub
+2. Import your repository on [Vercel](https://vercel.com/new)
+3. Deploy (Vercel will auto-detect Next.js settings)
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+After deployment, you'll get a URL like: `https://your-app-name.vercel.app`
+
+## How to Use After Deployment
+
+### Step 1: Include the Script
+
+Add this script tag to your HTML (replace with your actual Vercel domain):
+
+```html
+<script src="https://your-app-name.vercel.app/color-widget.js"></script>
+```
+
+### Step 2: Use the Widget
+
+Add the custom element anywhere in your HTML:
+
+```html
+<color-widget></color-widget>
+```
+
+### Complete Example
+
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Website</title>
+  <script src="https://your-app-name.vercel.app/color-widget.js"></script>
+</head>
+<body>
+  <h1>Welcome to My Website</h1>
+  
+  <!-- Add the widget here -->
+  <color-widget></color-widget>
+  
+</body>
+</html>
+```
+
+### React/Next.js Example
+
+```jsx
+import Script from 'next/script';
+
+export default function MyPage() {
+  return (
+    <>
+      <Script src="https://your-app-name.vercel.app/color-widget.js" />
+      <color-widget></color-widget>
+    </>
+  );
+}
+```
+
+## Project Structure
+
+- `/public/color-widget.js` - The Shadow DOM web component
+- `/app/page.tsx` - Demo page showing the widget
+- `/app/usage/page.tsx` - Detailed usage instructions
+
+## Learn More
+
+- [Next.js Documentation](https://nextjs.org/docs)
+- [Web Components](https://developer.mozilla.org/en-US/docs/Web/Web_Components)
+- [Shadow DOM](https://developer.mozilla.org/en-US/docs/Web/API/Web_components/Using_shadow_DOM)

@@ -6,6 +6,7 @@ export default function Home() {
           <h1 className="text-4xl font-bold text-black dark:text-zinc-50 mb-4">
             Random Color Generator Widget
           </h1>
+
         </div>
         
         <div className="w-full border-2 border-gray-300 rounded-lg overflow-hidden shadow-lg">
